@@ -15,4 +15,5 @@ define forbidden_flavors = u u~ s s~ c c~ b b~ t t~ # step 3
 generate p p > z /forbidden_flavors QED=1 --NLO --beam_types=proton@(1,-1,21) # --beam_types options is step 2.
 !rm -rf pp_z
 output pp_z
-launch pp_z -i```
+launch pp_z -i
+```
