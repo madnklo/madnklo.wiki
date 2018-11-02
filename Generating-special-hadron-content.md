@@ -5,7 +5,7 @@ We must do three things:
 2. specify the "beam_types" so as to not backward evolve to other flavors with collinear factorization counterterms
 3. forbid other flavors in loops
 
-Example for Drell-Yann with only down quarks
+Example for Drell-Yan with only down quarks
 
 ```define p = d d~ g # step 1.
 define j = d d~ g # step 1.
