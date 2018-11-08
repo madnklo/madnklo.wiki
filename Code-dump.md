@@ -1,4 +1,4 @@
-`##########################################################################################
+```##########################################################################################
 #
 # Copyright (c) 2009 The MadGraph5_aMC@NLO Development team and Contributors
 #
@@ -367,4 +367,4 @@ class QCD_final_collinear_0_QQxq(currents.QCDLocalCollinearCurrent):
             hel_config=hel_config,
             squared_orders=tuple(sorted(current.get('squared_orders').items())))
         return result
-`
+```
