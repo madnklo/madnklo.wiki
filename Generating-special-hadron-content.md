@@ -7,7 +7,8 @@ We must do three things:
 
 Example for Drell-Yan with only down quarks
 
-```define p = d d~ g # step 1.
+```
+define p = d d~ g # step 1.
 define j = d d~ g # step 1.
 
 define forbidden_flavors = u u~ s s~ c c~ b b~ t t~ # step 3
