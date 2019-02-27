@@ -17,5 +17,5 @@ The main features are the following:
 
 ## Commands
 
-<Insert code to monkey-copy>
+\<Insert code to monkey-copy\>
 
