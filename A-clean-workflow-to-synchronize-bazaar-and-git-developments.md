@@ -8,7 +8,7 @@ Now that `MadNkLO` has significantly diverged from the main `Madgraph5_aMC@NLO` 
 
 The proposed approach is to follow the following diagram:
 
-![building a tooth in the crocodile scheme](https://user-images.githubusercontent.com/12328649/53497119-c888ce80-3aa3-11e9-9b0d-2ea68a7e26a8.png)
+![building a tooth in the crocodile scheme](https://user-images.githubusercontent.com/12328649/53501176-0689f080-3aac-11e9-8ed4-9910e0795d7d.png)
 
 The main features are the following:
 * in each development tree, we maintain an `interface` branch
