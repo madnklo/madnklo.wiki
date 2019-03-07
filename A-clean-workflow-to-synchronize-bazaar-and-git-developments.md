@@ -21,7 +21,7 @@ One we start building a few steps back and forth, the name of the process should
 
 ## Commands
 
-**IMPORTANT: to keep the detailed history of the importation, make sure that all merges use the `--no-ff` option**
+**IMPORTANT: to keep the detailed history of the importation, make sure that all merges use the `--no-ff` option, see [this link](https://mijingo.com/blog/why-you-shouldnt-use-git-fast-forward) for a discussion of why.**
 
 ### How to synchronize from Bazaar to Git
 
