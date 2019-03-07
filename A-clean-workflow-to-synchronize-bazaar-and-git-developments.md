@@ -21,6 +21,8 @@ One we start building a few steps back and forth, the name of the process should
 
 ## Commands
 
+**IMPORTANT: to keep the detailed history of the importation, make sure that all merges use the `--no-ff` option**
+
 ### How to synchronize from Bazaar to Git
 
 *Note: using the interface branch in the source repo so we directly import from the `master`*
