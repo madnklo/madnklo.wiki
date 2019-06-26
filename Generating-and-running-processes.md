@@ -23,7 +23,7 @@ The process and its subtraction can be generated using
 import model loop_sm
 set subtraction_currents_scheme cataniseymour
 set subtraction_mappings_scheme FinalGroupingDisjoint
-generate e+ e- > j j / Z --NNLO=QCD --ignore_contributions=V,RV,VV
+generate e+ e- > j j / Z --NNLO=QCD --ignore_contributions=V,RV,VV --RR=e+ e- > u u~ d d~
 output ee2jj --ignore_integrated_counterterms=all
 ```
 
